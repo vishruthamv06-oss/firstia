@@ -2,6 +2,7 @@
 package com.demo;
 
 public class AverageCalculator {
+    
 
     // Average of two numbers
     public double averageOfTwo(int a, int b) {
